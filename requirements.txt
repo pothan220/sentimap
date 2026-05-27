@@ -1,0 +1,30 @@
+# Core framework
+streamlit>=1.40.0
+
+# Authentication
+google-auth>=2.30.0
+google-auth-oauthlib>=1.2.0
+requests-oauthlib>=2.0.0
+streamlit-cookies-manager>=0.2.0
+
+# Database
+pymongo>=4.10.0
+
+# PDF processing — pypdf replaces the abandoned PyPDF2
+pypdf>=4.0.0
+
+# NLP & ML
+spacy>=3.8.0
+# After install, run: python -m spacy download en_core_web_sm
+sentence-transformers>=3.0.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+pandas>=2.1.0
+
+# Graph visualisation
+networkx>=3.2.0
+pyvis>=0.3.2
+matplotlib>=3.8.0
+
+# Misc
+requests>=2.31.0
