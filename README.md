@@ -105,17 +105,7 @@ Open [http://localhost:8501](http://localhost:8501).
 
 ---
 
-## Troubleshooting
 
-| Symptom | Fix |
-|---|---|
-| `KeyError: 'MONGO_URI'` | `.env` not loaded or variable missing — see step 3 |
-| `OAuth state mismatch` | Browser blocked cookies, or you navigated back — click Sign in again |
-| Blank graph on History page | GridFS file was deleted from Atlas, or ObjectId mismatch |
-| `KMeans n_clusters > n_samples` | Fewer keywords than clusters — app auto-adjusts; try a higher top-% slider |
-| Slow first load | Expected — SpaCy and Sentence-BERT initialise on first run, then cache |
-
----
 
 ## Acknowledgements
 
